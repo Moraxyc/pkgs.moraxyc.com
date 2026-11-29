@@ -119,11 +119,6 @@
       ]
     },
     {
-      "id": "remora",
-      "repository": "moraxyc/Remora",
-      "releases": []
-    },
-    {
       "id": "whois42d-ng",
       "repository": "moraxyc/whois42d-ng",
       "releases": [
